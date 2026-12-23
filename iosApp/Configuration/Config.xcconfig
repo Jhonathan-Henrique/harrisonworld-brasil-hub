@@ -1,0 +1,6 @@
+// Preencha com o Team ID da sua conta Apple Developer para rodar em um iPhone físico.
+TEAM_ID=
+PRODUCT_NAME=HWBrasilHub
+PRODUCT_BUNDLE_IDENTIFIER=br.com.hwbrasilhub
+MARKETING_VERSION=1.0.0
+CURRENT_PROJECT_VERSION=1

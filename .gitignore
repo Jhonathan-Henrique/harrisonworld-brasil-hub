@@ -1,0 +1,15 @@
+local.properties
+.gradle/
+.kotlin/
+.idea/
+build/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.log
+xcuserdata/
+DerivedData/
+.DS_Store
+Thumbs.db
+desktop.ini
