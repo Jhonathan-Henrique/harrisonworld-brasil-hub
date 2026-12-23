@@ -58,6 +58,17 @@ The app explores one question: what would it look like if this catalog spoke dir
 
 <div align="center"><sub>The interface is in Portuguese because the app is made for Brazilian players. Captured on an Android emulator.</sub></div>
 
+### Same code on both systems
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="220" alt="Home screen on Android"><br><sub><b>Android</b></sub></td>
+    <td align="center"><img src="docs/screenshots/iphone.png" width="220" alt="Home screen on the iPhone simulator"><br><sub><b>iPhone</b></sub></td>
+  </tr>
+</table>
+
+<div align="center"><sub>The iPhone screenshot is taken by GitHub Actions, which builds the app and opens it on a simulator.</sub></div>
+
 ## Key features
 
 <table>
@@ -174,10 +185,10 @@ Open the folder, choose **androidApp** and click **Run ▶**. Or, with JDK 17 or
 
 ## Project status
 
-Working prototype, tested on an Android emulator and opened on a Galaxy S24 Ultra.
+Working prototype, tested on an Android emulator and opened on a Galaxy S24 Ultra. On iOS, it builds and opens on the iPhone simulator; the other screens have not been tested there yet.
 
 - [x] Android app with live prices and videos
-- [x] Shared code compiling for iOS
+- [x] iOS app building and opening on the simulator
 - [ ] Test every screen on a physical iPhone
 - [ ] Backend for Portuguese requests and creator applications, which today stay on the device
 - [ ] Notifications for launches and sales

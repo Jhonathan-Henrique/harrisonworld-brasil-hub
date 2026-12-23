@@ -58,6 +58,17 @@ O app explora uma pergunta: como seria se esse catálogo falasse direto com joga
 
 <div align="center"><sub>Capturas feitas em um emulador Android.</sub></div>
 
+### O mesmo código nos dois sistemas
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="220" alt="Tela inicial no Android"><br><sub><b>Android</b></sub></td>
+    <td align="center"><img src="docs/screenshots/iphone.png" width="220" alt="Tela inicial no simulador de iPhone"><br><sub><b>iPhone</b></sub></td>
+  </tr>
+</table>
+
+<div align="center"><sub>A foto do iPhone é tirada pelo GitHub Actions, que compila o app e o abre em um simulador.</sub></div>
+
 ## Principais recursos
 
 <table>
@@ -174,10 +185,10 @@ Abra a pasta, escolha **androidApp** e clique em **Run ▶**. Ou, com JDK 17 ou 
 
 ## Situação do projeto
 
-Protótipo funcionando, testado em um emulador Android e aberto em um Galaxy S24 Ultra.
+Protótipo funcionando, testado em um emulador Android e aberto em um Galaxy S24 Ultra. No iOS, compila e abre no simulador de iPhone; as outras telas ainda não foram testadas lá.
 
 - [x] App Android com preços e vídeos ao vivo
-- [x] Código compartilhado compilando para iOS
+- [x] App iOS compilando e abrindo no simulador
 - [ ] Testar todas as telas em um iPhone físico
 - [ ] Servidor para os pedidos de português e de criadores, que hoje ficam só no aparelho
 - [ ] Notificações de lançamentos e promoções
